@@ -1,0 +1,18 @@
+warning: measure-counter-event is not exported
+warning: measure-spanner-event is not exported
+warning: note-grouping-event is not exported
+warning: vowel-transition-event is not exported
+warning: ligature-event is not exported
+warning: percent-event in FiguredBass is not exported
+warning: finger-glide-event is not exported
+warning: duration-line-event is not exported
+warning: optional-material-event is not exported
+warning: staff-highlight-event is not exported
+warning: AmbitusNoteHead is not exported
+warning: MeasureCounter is not exported
+warning: BalloonText is not exported
+warning: Custos is not exported
+warning: footnote-event is not exported
+warning: PercentRepeatCounter is not exported
+warning: note-event in NoteNames is not exported
+warning: VoiceFollower is not exported

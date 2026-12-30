@@ -1,0 +1,2 @@
+warning: the midiInstrument "nose flute" is not known
+warning: a clef is moved by octaves only

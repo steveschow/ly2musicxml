@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0">
+  <identification>
+    <encoding>
+      <software>LilyPond VERSION</software>
+      <supports element="beam" type="yes"/>
+      <supports element="stem" type="no"/>
+      <supports element="print" type="no" attribute="new-system" value="yes"/>
+      <supports element="print" type="no" attribute="new-page" value="yes"/>
+    </encoding>
+  </identification>
+  <part-list>
+    <score-part id="P1">
+      <part-name/>
+      <score-instrument id="P1-I1">
+        <instrument-name>closedhihat</instrument-name>
+      </score-instrument>
+      <score-instrument id="P1-I2">
+        <instrument-name>openhihat</instrument-name>
+      </score-instrument>
+      <score-instrument id="P1-I3">
+        <instrument-name>splashhihat</instrument-name>
+      </score-instrument>
+      <score-instrument id="P1-I4">
+        <instrument-name>pedalhihat</instrument-name>
+      </score-instrument>
+      <midi-instrument id="P1-I1">
+        <midi-channel>10</midi-channel>
+        <midi-unpitched>43</midi-unpitched>
+      </midi-instrument>
+      <midi-instrument id="P1-I2">
+        <midi-channel>10</midi-channel>
+        <midi-unpitched>47</midi-unpitched>
+      </midi-instrument>
+      <midi-instrument id="P1-I3">
+        <midi-channel>10</midi-channel>
+        <midi-unpitched>45</midi-unpitched>
+      </midi-instrument>
+      <midi-instrument id="P1-I4">
+        <midi-channel>10</midi-channel>
+        <midi-unpitched>45</midi-unpitched>
+      </midi-instrument>
+    </score-part>
+  </part-list>
+  <part id="P1">
+    <measure number="1">
+      <attributes>
+        <divisions>1</divisions>
+        <time symbol="common">
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <clef>
+          <sign>percussion</sign>
+        </clef>
+      </attributes>
+      <note>
+        <unpitched>
+          <display-step>E</display-step>
+          <display-octave>5</display-octave>
+        </unpitched>
+        <duration>1</duration>
+        <instrument id="P1-I1"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notehead>x</notehead>
+        <notations>
+          <technical>
+            <stopped placement="above"/>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <unpitched>
+          <display-step>E</display-step>
+          <display-octave>5</display-octave>
+        </unpitched>
+        <duration>1</duration>
+        <instrument id="P1-I2"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notehead>x</notehead>
+        <notations>
+          <technical>
+            <open placement="above"/>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <unpitched>
+          <display-step>D</display-step>
+          <display-octave>4</display-octave>
+        </unpitched>
+        <duration>1</duration>
+        <instrument id="P1-I3"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notehead>x</notehead>
+        <notations>
+          <technical>
+            <open placement="below"/>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <unpitched>
+          <display-step>D</display-step>
+          <display-octave>4</display-octave>
+        </unpitched>
+        <duration>1</duration>
+        <instrument id="P1-I4"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <notehead>x</notehead>
+      </note>
+    </measure>
+  </part>
+</score-partwise>

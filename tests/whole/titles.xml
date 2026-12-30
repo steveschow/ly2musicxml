@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0">
+  <work>
+    <work-number>Op. 1</work-number>
+    <work-title>Book title</work-title>
+  </work>
+  <movement-title>First</movement-title>
+  <identification>
+    <creator type="composer">Another</creator>
+    <creator type="lyricist">Poet</creator>
+    <creator type="lyricist">Lyricist</creator>
+    <encoding>
+      <software>LilyPond VERSION</software>
+      <supports element="beam" type="yes"/>
+      <supports element="stem" type="no"/>
+      <supports element="print" type="no" attribute="new-system" value="yes"/>
+      <supports element="print" type="no" attribute="new-page" value="yes"/>
+    </encoding>
+    <miscellaneous>
+      <miscellaneous-field name="subtitle">in B♭</miscellaneous-field>
+      <miscellaneous-field name="instrument">Flute</miscellaneous-field>
+    </miscellaneous>
+  </identification>
+  <credit page="1">
+    <credit-type>title</credit-type>
+    <credit-words default-x="600" default-y="1640" justify="center" valign="top">Book title</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>subtitle</credit-type>
+    <credit-words default-x="600" default-y="1590" justify="center" valign="top">in B♭
+Flute</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="57.14" default-y="1490" justify="left" valign="top">Poet
+Lyricist
+First</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>composer</credit-type>
+    <credit-words default-x="1142.86" default-y="1490" justify="right" valign="top">Another
+Op. 1</credit-words>
+  </credit>
+  <part-list>
+    <score-part id="P1">
+      <part-name/>
+    </score-part>
+  </part-list>
+  <part id="P1">
+    <measure number="1">
+      <attributes>
+        <divisions>1</divisions>
+        <key>
+          <fifths>0</fifths>
+          <mode>major</mode>
+        </key>
+        <time>
+          <beats>1</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+      </attributes>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+    </measure>
+  </part>
+</score-partwise>

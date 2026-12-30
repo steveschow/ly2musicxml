@@ -1,0 +1,24 @@
+warning: ligature-event is not exported
+warning: a clef is of a kind that is not exported
+warning: pes-or-flexa-event is not exported
+warning: episema-event is not exported
+warning: VaticanaLigature is not exported
+warning: Custos is not exported
+warning: Divisio is not exported
+warning: ligature-event is not exported
+warning: a clef is of a kind that is not exported
+warning: KievanLigature is not exported
+warning: ligature-event is not exported
+warning: a clef is of a kind that is not exported
+warning: MensuralLigature is not exported
+warning: Custos is not exported
+warning: SignumRepetitionis is not exported
+warning: note-event in ChordGrid is not exported
+warning: a score without staves is not exported
+warning: ApproximatePitchNoteHead is not exported
+warning: MeasureGrouping is not exported
+warning: GridLine is not exported
+warning: DoublePercentRepeatCounter is not exported
+warning: marks in a passage that LilyPond leaves out are not exported
+warning: StaffEllipsis is not exported
+warning: LyricRepeatCount is not exported

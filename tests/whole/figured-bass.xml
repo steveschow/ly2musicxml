@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0">
+  <identification>
+    <encoding>
+      <software>LilyPond VERSION</software>
+      <supports element="beam" type="yes"/>
+      <supports element="stem" type="no"/>
+      <supports element="print" type="no" attribute="new-system" value="yes"/>
+      <supports element="print" type="no" attribute="new-page" value="yes"/>
+    </encoding>
+  </identification>
+  <part-list>
+    <score-part id="P1">
+      <part-name/>
+    </score-part>
+  </part-list>
+  <part id="P1">
+    <measure number="1">
+      <attributes>
+        <divisions>2</divisions>
+        <key>
+          <fifths>0</fifths>
+          <mode>major</mode>
+        </key>
+        <time symbol="common">
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <clef>
+          <sign>F</sign>
+          <line>4</line>
+        </clef>
+      </attributes>
+      <figured-bass placement="below">
+        <figure>
+          <figure-number>6</figure-number>
+          <suffix>sharp</suffix>
+        </figure>
+        <figure>
+          <figure-number>4</figure-number>
+          <suffix>flat</suffix>
+        </figure>
+        <duration>2</duration>
+      </figured-bass>
+      <figured-bass placement="below">
+        <figure/>
+        <figure>
+          <figure-number>3</figure-number>
+        </figure>
+        <duration>4</duration>
+      </figured-bass>
+      <figured-bass placement="below">
+        <figure>
+          <prefix>sharp</prefix>
+        </figure>
+        <duration>2</duration>
+      </figured-bass>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>whole</type>
+      </note>
+    </measure>
+    <measure number="2">
+      <figured-bass parentheses="yes" placement="below">
+        <figure>
+          <figure-number>6</figure-number>
+        </figure>
+        <figure>
+          <figure-number>4</figure-number>
+        </figure>
+        <duration>2</duration>
+      </figured-bass>
+      <figured-bass placement="below">
+        <figure>
+          <figure-number>7</figure-number>
+        </figure>
+        <figure>
+          <figure-number>5</figure-number>
+          <suffix>back-slash</suffix>
+        </figure>
+        <duration>2</duration>
+      </figured-bass>
+      <figured-bass placement="below">
+        <figure>
+          <figure-number>6</figure-number>
+          <suffix>slash</suffix>
+        </figure>
+        <figure>
+          <figure-number>5</figure-number>
+          <suffix>plus</suffix>
+        </figure>
+        <duration>2</duration>
+      </figured-bass>
+      <figured-bass>
+        <figure/>
+        <duration>1</duration>
+      </figured-bass>
+      <figured-bass placement="below">
+        <figure>
+          <prefix>natural</prefix>
+          <figure-number>6</figure-number>
+          <suffix>plus</suffix>
+        </figure>
+        <figure>
+          <figure-number>x</figure-number>
+        </figure>
+        <duration>1</duration>
+      </figured-bass>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>8</duration>
+        <voice>1</voice>
+        <type>whole</type>
+      </note>
+    </measure>
+  </part>
+</score-partwise>

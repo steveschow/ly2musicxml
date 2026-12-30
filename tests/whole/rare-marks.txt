@@ -1,0 +1,3 @@
+warning: parentheses around a Script are not exported
+warning: parentheses around a Rest are not exported
+warning: the interval of a trill is not exported

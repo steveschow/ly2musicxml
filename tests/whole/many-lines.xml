@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0">
+  <identification>
+    <encoding>
+      <software>LilyPond VERSION</software>
+      <supports element="beam" type="yes"/>
+      <supports element="stem" type="no"/>
+      <supports element="print" type="no" attribute="new-system" value="yes"/>
+      <supports element="print" type="no" attribute="new-page" value="yes"/>
+    </encoding>
+  </identification>
+  <part-list>
+    <score-part id="P1">
+      <part-name/>
+    </score-part>
+  </part-list>
+  <part id="P1">
+    <measure number="1">
+      <attributes>
+        <divisions>1</divisions>
+        <key>
+          <fifths>0</fifths>
+          <mode>major</mode>
+        </key>
+        <time symbol="common">
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+      </attributes>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <notations>
+          <slur type="start" number="1"/>
+          <slur type="start" number="2"/>
+          <slur type="start" number="3"/>
+          <slur type="start" number="4"/>
+          <slur type="start" number="5"/>
+          <slur type="start" number="6"/>
+          <slur type="start" number="7"/>
+          <slur type="start" number="8"/>
+          <slur type="start" number="9"/>
+          <slur type="start" number="10"/>
+          <slur type="start" number="11"/>
+          <slur type="start" number="12"/>
+          <slur type="start" number="13"/>
+          <slur type="start" number="14"/>
+          <slur type="start" number="15"/>
+          <slur type="start" number="16"/>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <notations>
+          <slur type="stop" number="1"/>
+          <slur type="stop" number="2"/>
+          <slur type="stop" number="3"/>
+          <slur type="stop" number="4"/>
+          <slur type="stop" number="5"/>
+          <slur type="stop" number="6"/>
+          <slur type="stop" number="7"/>
+          <slur type="stop" number="8"/>
+          <slur type="stop" number="9"/>
+          <slur type="stop" number="10"/>
+          <slur type="stop" number="11"/>
+          <slur type="stop" number="12"/>
+          <slur type="stop" number="13"/>
+          <slur type="stop" number="14"/>
+          <slur type="stop" number="15"/>
+          <slur type="stop" number="16"/>
+        </notations>
+      </note>
+    </measure>
+  </part>
+</score-partwise>

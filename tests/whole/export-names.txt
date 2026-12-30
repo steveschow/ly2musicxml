@@ -1,0 +1,1 @@
+warning: musicxmlInstrument and musicxmlSound cannot name several drums

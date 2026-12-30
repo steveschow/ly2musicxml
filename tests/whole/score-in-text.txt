@@ -1,0 +1,2 @@
+warning: a clef between two lines is written on the lower one
+warning: a score inside a text is not exported

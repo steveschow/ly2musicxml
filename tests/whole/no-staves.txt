@@ -1,0 +1,3 @@
+warning: a score without staves is not exported
+warning: note-event in ChordGrid is not exported
+warning: a score without staves is not exported

@@ -1,0 +1,4 @@
+warning: the bar line "k" is exported as an ordinary one
+warning: the sign of a percent repeat is not exported beside the notes of another voice
+warning: a clef between two lines is written on the lower one
+warning: a note or rest of length zero is not exported

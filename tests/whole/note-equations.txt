@@ -1,0 +1,2 @@
+warning: graphics in a text are not exported
+warning: a lyric can hold only words

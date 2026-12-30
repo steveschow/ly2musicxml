@@ -1,0 +1,1 @@
+warning: a mark where no note or rest starts is not exported

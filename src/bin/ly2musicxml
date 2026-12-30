@@ -1,0 +1,43 @@
+#!/bin/sh
+# ==========================================================================
+# Writes the MusicXML of LilyPond scores, and no PDF:
+#
+#     ly2musicxml [LilyPond options] score.ly ...
+#
+# This script must be in the folder bin of the exporter.  It may be called
+# through a link from another folder.
+#
+# It runs the lilypond of the PATH, or the one named in LILYPOND.
+# ==========================================================================
+
+usage() {
+    echo "Usage: ly2musicxml [LilyPond options] score.ly ..."
+    echo "Writes score.musicxml, and no PDF.  All options go to LilyPond."
+}
+
+case "${1:-}" in
+    "")
+        usage >&2
+        exit 2
+        ;;
+    -h | --help)
+        usage
+        exit 0
+        ;;
+esac
+
+# The script that a link leads to, also through several links.
+script=$0
+while test -L "$script"; do
+    target=$(readlink "$script")
+    case "$target" in
+        /*) script=$target ;;
+        *) script=$(dirname "$script")/$target ;;
+    esac
+done
+folder=$(cd "$(dirname "$script")/.." && pwd -P) || exit 1
+
+# LilyPond 2.24 cannot read a path with a space in include-settings, but it can
+# with -I.
+exec "${LILYPOND:-lilypond}" -I "$folder" -dinclude-settings=musicxml.ily \
+    -dno-print-pages "$@"

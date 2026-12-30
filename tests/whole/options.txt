@@ -1,0 +1,1 @@
+warning: musicxmlBeams has no value some; its default is used
